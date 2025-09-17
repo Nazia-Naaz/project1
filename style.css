@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Jama_Masjid_-_In_the_Noon.jpg/960px-Jama_Masjid_-_In_the_Noon.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 50px;
+    margin: 10px 0;
+    padding-bottom: 30px;
+  
+}
+.page1 h1{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: rgb(0, 0, 0);
+    font-size: 4rem;
+}
+.page1 img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    
+}
+.about{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10%;
+    text-align: center;
+    background-color: rgb(240, 240, 240);
+    border-radius: 50px;
+    
+
+} 
+.about h2{
+    font-size: 3vw;
+}
+.about p{
+    margin-top: 20px;
+    font-size: 1.3vw;
+    line-height: 1.6;
+    color: rgb(50, 50, 50);
+}   
+.history{
+    width: 100%;
+    height: auto;
+    
+    padding: 0 10%;
+    background-color: rgb(200, 200, 200);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 50px;
+    margin: 50px 0;
+    padding-bottom: 30px;
+}
+.history h2{
+    font-size: 3vw;
+    text-align: center;
+    padding-top: 30px;
+}
+.sub-heading h3{
+    text-align: left;
+    font-size: 2.3vw;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    width: fit-content;
+}
+.sub-heading p{
+    margin-top: 10px;
+    font-size: 1.3vw;
+    line-height: 1.6;
+    color: rgb(0, 0, 0);
+}
+.img-pro{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 10%;
+}
+.img-pro div{
+    width: 30%;
+    margin: 10px 0;
+}
+.img-pro img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.img-pro img:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+}
+.container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    padding: 0 10%;
+    background-color: rgb(240, 240, 240);
+}
+.left{
+    height: 40vh;
+  width: 40vw;
+  
+  border-radius: 50px;
+;
+}
+.left video{
+   height: 40vh;
+  width: 40vw;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 50px;
+  
+   
+}
+.right{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+.right h2{
+    font-size: 3vw;
+}
+.right p{
+    margin-top: 20px;
+    font-size: 1.3vw;
+    line-height: 1.3;
+    color: rgb(50, 50, 50);
+
+}
+
+
+.right a{
+  border: none;
+  padding: 12px 20px;
+  border-radius: 999px;
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #222222;
+  margin-bottom: 5.75rem;
+  margin-top: 1rem;
+  text-decoration: none;
+  align-items: left 
+}
+.right a:hover{
+    background-color: rgb(153, 153, 165);
+    color: aliceblue;
+}
+#last{
+    height: 50vh;
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.last-left{
+    height: 100%;
+    width: 70%;
+    
+}
+.last-left h3{
+    font-size: 3rem;
+    text-align: center;
+    padding: 20px 0;
+}
+.last-left p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
+}
+.last-right{
+    height: 100%;
+    width: 30%;
+    background-color: rgb(255, 255, 255);
+}
+.last-right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+   
+
+}
